@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TH - متجر الألعاب</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=Cairo:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- HEADER FIXED -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Menu Toggle -->
+            <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Logo -->
+            <div class="logo">
+                <span class="logo-icon">🎮</span>
+                <span class="logo-text">TH</span>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="search-container">
+                <input type="text" class="search-input" id="searchInput" placeholder="ادخل كلمة البحث">
+                <button class="search-btn" aria-label="بحث">
+                    <span>🔍</span>
+                </button>
+            </div>
+
+            <!-- Language Toggle -->
+            <button class="lang-toggle" id="langToggle" title="تبديل اللغة">
+                <span class="lang-ar">العربية</span>
+                <span class="lang-separator">|</span>
+                <span class="lang-en">EN</span>
+            </button>
+
+            <!-- User Profile & Cart -->
+            <div class="header-actions">
+                <button class="user-profile" aria-label="حسابي">
+                    <span>👤</span>
+                </button>
+                <button class="cart-btn" id="cartBtn" aria-label="السلة">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <div class="currency">ر.س 0</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SIDE MENU -->
+    <nav class="side-menu" id="sideMenu">
+        <button class="menu-close" id="menuClose" aria-label="إغلاق القائمة">✕</button>
+        <ul class="menu-links">
+            <li><a href="#home" class="menu-link">الرئيسية</a></li>
+            <li><a href="#products" class="menu-link">المنتجات</a></li>
+            <li><a href="#categories" class="menu-link">الفئات</a></li>
+            <li><a href="#offers" class="menu-link">العروض</a></li>
+            <li><a href="#contact" class="menu-link">اتصل بنا</a></li>
+            <li><a href="#about" class="menu-link">عن المتجر</a></li>
+        </ul>
+    </nav>
+
+    <!-- OVERLAY -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- HERO CAROUSEL -->
+        <section class="hero-carousel" id="heroCarousel">
+            <div class="carousel-wrapper">
+                <div class="carousel-slide active">
+                    <div class="slide-content">
+                        <img src="https://images.unsplash.com/photo-1552820728-8ac41f1b4dfe?w=1920&h=900&fit=crop" alt="أحدث الألعاب" class="slide-image">
+                        <div class="slide-overlay">
+                            <h1 class="slide-title">أحدث إصدارات الألعاب</h1>
+                            <p class="slide-desc">اكتشف أفضل الألعاب الحصرية بأقل الأسعار</p>
+                            <button class="cta-btn">تصفح الآن</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-slide">
+                    <div class="slide-content">
+                        <img src="https://images.unsplash.com/photo-1538481143235-417d10fd1d5d?w=1920&h=900&fit=crop" alt="ملحقات الألعاب" class="slide-image">
+                        <div class="slide-overlay">
+                            <h1 class="slide-title">ملحقات وأجهزة احترافية</h1>
+                            <p class="slide-desc">أفضل الأجهزة الطرفية للاعبين المحترفين</p>
+                            <button class="cta-btn">تسوق الآن</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-slide">
+                    <div class="slide-content">
+                        <img src="https://images.unsplash.com/photo-1612198188060-c7c2a3b66eae?w=1920&h=900&fit=crop" alt="عروض خاصة" class="slide-image">
+                        <div class="slide-overlay">
+                            <h1 class="slide-title">عروض حصرية محدودة</h1>
+                            <p class="slide-desc">خصم يصل إلى 50% على المنتجات المختارة</p>
+                            <button class="cta-btn">استفد الآن</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-slide">
+                    <div class="slide-content">
+                        <img src="https://images.unsplash.com/photo-1560253239-c2a85c1a3c2d?w=1920&h=900&fit=crop" alt="منصات الألعاب" class="slide-image">
+                        <div class="slide-overlay">
+                            <h1 class="slide-title">جميع أنظمة الألعاب</h1>
+                            <p class="slide-desc">PS5، Xbox Series X، PC ونينتندو</p>
+                            <button class="cta-btn">اكتشف المزيد</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-slide">
+                    <div class="slide-content">
+                        <img src="https://images.unsplash.com/photo-1542751371-69c96c3cf81c?w=1920&h=900&fit=crop" alt="ألعاب شهيرة" class="slide-image">
+                        <div class="slide-overlay">
+                            <h1 class="slide-title">الألعاب الأكثر مبيعاً</h1>
+                            <p class="slide-desc">اشترِ الألعاب التي يحبها ملايين اللاعبين</p>
+                            <button class="cta-btn">شاهد الأفضل</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-btn prev" id="prevBtn" aria-label="الشريحة السابقة">❮</button>
+            <button class="carousel-btn next" id="nextBtn" aria-label="الشريحة التالية">❯</button>
+
+            <!-- Carousel Dots -->
+            <div class="carousel-dots">
+                <button class="dot active" data-slide="0" aria-label="الشريحة 1"></button>
+                <button class="dot" data-slide="1" aria-label="الشريحة 2"></button>
+                <button class="dot" data-slide="2" aria-label="الشريحة 3"></button>
+                <button class="dot" data-slide="3" aria-label="الشريحة 4"></button>
+                <button class="dot" data-slide="4" aria-label="الشريحة 5"></button>
+            </div>
+        </section>
+
+        <!-- LATEST PRODUCTS SECTION -->
+        <section class="products-section" id="products">
+            <h2 class="section-title">أحدث المنتجات</h2>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded here by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- CART PAGE (HIDDEN BY DEFAULT) -->
+    <div class="cart-page" id="cartPage" style="display: none;">
+        <div class="cart-container">
+            <button class="back-btn" id="backBtn">← العودة</button>
+            <h1 class="cart-title">سلتك</h1>
+            <div class="cart-content" id="cartContent">
+                <!-- Cart items will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>

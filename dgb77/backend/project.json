@@ -1,0 +1,18 @@
+{
+  "name": "TH Store Backend",
+  "version": "1.0.0",
+  "description": "Backend API for TH Gaming Store - Complete e-commerce system",
+  "author": "TH Store",
+  "license": "MIT",
+  "keywords": [
+    "ecommerce",
+    "gaming",
+    "store",
+    "api",
+    "backend",
+    "node",
+    "express",
+    "mongodb",
+    "authentication"
+  ]
+}

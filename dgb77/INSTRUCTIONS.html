@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تعليمات التشغيل - Gaming Store</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Tajawal', 'Cairo', sans-serif;
+            background: linear-gradient(135deg, #0B0B0B 0%, #1A1A1A 100%);
+            color: #FFFFFF;
+            line-height: 1.6;
+            direction: rtl;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        h1 {
+            color: #00FF4C;
+            text-shadow: 0 0 20px rgba(0, 255, 76, 0.5);
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 36px;
+        }
+        
+        .section {
+            background: rgba(26, 26, 26, 0.8);
+            border: 2px solid rgba(0, 255, 76, 0.2);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .section:hover {
+            border-color: #00FF4C;
+            box-shadow: 0 0 20px rgba(0, 255, 76, 0.3);
+        }
+        
+        .section h2 {
+            color: #00FF4C;
+            margin-bottom: 16px;
+            font-size: 24px;
+        }
+        
+        .section p {
+            color: #B0B0B0;
+            margin-bottom: 12px;
+        }
+        
+        .section ol, .section ul {
+            margin: 16px 0 16px 32px;
+            color: #B0B0B0;
+        }
+        
+        .section li {
+            margin-bottom: 10px;
+        }
+        
+        code {
+            background: rgba(0, 255, 76, 0.1);
+            padding: 4px 8px;
+            border-radius: 4px;
+            color: #00FF4C;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .button {
+            display: inline-block;
+            background: linear-gradient(135deg, #00FF4C 0%, #00DD40 100%);
+            color: #000;
+            padding: 12px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            margin-top: 16px;
+            box-shadow: 0 0 20px rgba(0, 255, 76, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 0 30px rgba(0, 255, 76, 0.5);
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 16px;
+            margin: 20px 0;
+        }
+        
+        .feature {
+            background: rgba(0, 255, 76, 0.05);
+            border-left: 4px solid #00FF4C;
+            padding: 16px;
+            border-radius: 8px;
+        }
+        
+        .feature h3 {
+            color: #00FF4C;
+            margin-bottom: 8px;
+        }
+        
+        .feature p {
+            color: #B0B0B0;
+            font-size: 14px;
+        }
+        
+        .warning {
+            background: rgba(255, 0, 0, 0.1);
+            border-left: 4px solid #FF0000;
+            padding: 16px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .success {
+            background: rgba(0, 255, 76, 0.1);
+            border-left: 4px solid #00FF4C;
+            padding: 16px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .footer {
+            text-align: center;
+            color: #B0B0B0;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(0, 255, 76, 0.2);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Gaming Store - دليل التشغيل</h1>
+        
+        <div class="success">
+            <strong>✅ مبروك!</strong> تم إنشاء المشروع بنجاح.
+        </div>
+        
+        <!-- Quick Start -->
+        <div class="section">
+            <h2>🚀 البدء السريع</h2>
+            <p>يمكنك فتح الموقع بطرق متعددة:</p>
+            <ol>
+                <li><strong>الطريقة الأولى:</strong> افتح ملف <code>index.html</code> مباشرة في المتصفح</li>
+                <li><strong>الطريقة الثانية:</strong> استخدم Live Server من VS Code</li>
+                <li><strong>الطريقة الثالثة:</strong> استخدم خادم Python المدمج</li>
+            </ol>
+        </div>
+        
+        <!-- Features -->
+        <div class="section">
+            <h2>✨ المميزات الرئيسية</h2>
+            <div class="features">
+                <div class="feature">
+                    <h3>📱 Mobile-First</h3>
+                    <p>تصميم متجاوب 100% يعمل على جميع الأجهزة</p>
+                </div>
+                <div class="feature">
+                    <h3>🌐 RTL Support</h3>
+                    <p>دعم كامل للغة العربية من اليمين لليسار</p>
+                </div>
+                <div class="feature">
+                    <h3>🎨 Gaming Design</h3>
+                    <p>تصميم عصري بأخضر نيون على خلفية سوداء</p>
+                </div>
+                <div class="feature">
+                    <h3>🎠 Auto Carousel</h3>
+                    <p>كاروسيل تلقائي مع 5 شرائح احترافية</p>
+                </div>
+                <div class="feature">
+                    <h3>🛒 Shopping Cart</h3>
+                    <p>سلة تسوق ذكية مع حفظ تلقائي</p>
+                </div>
+                <div class="feature">
+                    <h3>🔄 Multi-Language</h3>
+                    <p>دعم العربية والإنجليزية بتبديل فوري</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- File Structure -->
+        <div class="section">
+            <h2>📁 بنية الملفات</h2>
+            <code style="display: block; padding: 12px; background: rgba(0, 0, 0, 0.5); border-radius: 8px; overflow-x: auto; margin: 12px 0;">
+dgb77/<br/>
+├── index.html      (الملف الرئيسي)<br/>
+├── styles.css      (جميع الأنماط)<br/>
+├── app.js          (جميع الوظائف)<br/>
+├── README.md       (دليل شامل)<br/>
+├── PROJECT.md      (معلومات المشروع)<br/>
+├── package.json    (معلومات NPM)<br/>
+├── .gitignore      (ملفات Git)<br/>
+└── .vscode/        (إعدادات VS Code)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;└── tasks.json
+            </code>
+        </div>
+        
+        <!-- Installation Methods -->
+        <div class="section">
+            <h2>💻 طرق التشغيل</h2>
+            
+            <h3 style="color: #00FF4C; margin-top: 20px; margin-bottom: 12px;">الطريقة 1: فتح مباشر</h3>
+            <p>1. انقر بزر الماوس الأيمن على <code>index.html</code></p>
+            <p>2. اختر "فتح باستخدام" أو "Open with"</p>
+            <p>3. اختر متصفحك المفضل</p>
+            
+            <h3 style="color: #00FF4C; margin-top: 20px; margin-bottom: 12px;">الطريقة 2: Live Server (VS Code)</h3>
+            <p>1. تأكد من تثبيت Live Server</p>
+            <p>2. انقر بزر الماوس الأيمن على <code>index.html</code></p>
+            <p>3. اختر "Open with Live Server"</p>
+            <p style="margin-top: 8px;"><strong>أو:</strong> اضغط <code>Alt+L</code> ثم <code>Alt+O</code></p>
+            
+            <h3 style="color: #00FF4C; margin-top: 20px; margin-bottom: 12px;">الطريقة 3: Python Server</h3>
+            <code style="display: block; padding: 12px; background: rgba(0, 0, 0, 0.5); border-radius: 8px; margin: 12px 0;">
+cd C:\Users\وضــــــــــــــوحه\Downloads\dgb77<br/>
+python -m http.server 8000
+            </code>
+            <p>ثم افتح <code>http://localhost:8000</code> في المتصفح</p>
+        </div>
+        
+        <!-- Key Features -->
+        <div class="section">
+            <h2>🎯 الميزات الأساسية</h2>
+            <ul>
+                <li><strong>🔍 بحث فوري:</strong> ابحث عن المنتجات أثناء الكتابة</li>
+                <li><strong>🌍 تبديل لغة:</strong> اختر بين العربية والإنجليزية</li>
+                <li><strong>📱 قائمة جانبية:</strong> تنزلق من اليمين على الأجهزة الذكية</li>
+                <li><strong>🎠 كاروسيل ذكي:</strong> يتوقف عند اللمس ويدعم السحب</li>
+                <li><strong>🛒 سلة محفوظة:</strong> تحفظ تلقائياً في المتصفح</li>
+                <li><strong>💰 حساب الضرائب:</strong> تحديث ديناميكي للأسعار</li>
+                <li><strong>✨ تأثيرات بصرية:</strong> انتقالات سلسة وظلال متوهجة</li>
+            </ul>
+        </div>
+        
+        <!-- Customization -->
+        <div class="section">
+            <h2>🎨 التخصيص</h2>
+            <h3 style="color: #00FF4C; margin-top: 16px; margin-bottom: 12px;">تغيير الألوان</h3>
+            <p>عدّل متغيرات CSS في بداية <code>styles.css</code>:</p>
+            <code style="display: block; padding: 12px; background: rgba(0, 0, 0, 0.5); border-radius: 8px; margin: 12px 0; overflow-x: auto;">
+:root {<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;--primary-green: #00FF4C;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;--dark-bg: #0B0B0B;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;--card-dark: #1A1A1A;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;/* ... باقي الألوان */<br/>
+}
+            </code>
+            
+            <h3 style="color: #00FF4C; margin-top: 16px; margin-bottom: 12px;">إضافة منتجات</h3>
+            <p>عدّل مصفوفة <code>productsData</code> في <code>app.js</code>:</p>
+            <code style="display: block; padding: 12px; background: rgba(0, 0, 0, 0.5); border-radius: 8px; margin: 12px 0; overflow-x: auto;">
+const productsData = [{<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;id: 1,<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;name: 'Product Name',<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;price: 999,<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;image: 'image-url.jpg'<br/>
+}];
+            </code>
+        </div>
+        
+        <!-- Browser Support -->
+        <div class="section">
+            <h2>🌐 التوافقية</h2>
+            <ul>
+                <li>✅ Chrome/Edge (آخر إصدار)</li>
+                <li>✅ Firefox (آخر إصدار)</li>
+                <li>✅ Safari (آخر إصدار)</li>
+                <li>✅ جميع متصفحات الهواتف الذكية</li>
+            </ul>
+        </div>
+        
+        <!-- Performance -->
+        <div class="section">
+            <h2>⚡ الأداء</h2>
+            <ul>
+                <li>🚀 بدون مكتبات ثقيلة (Vanilla JavaScript)</li>
+                <li>🚀 تحميل سريع جداً</li>
+                <li>🚀 حجم الملفات صغير</li>
+                <li>🚀 متحسّن لمحركات البحث (SEO)</li>
+            </ul>
+        </div>
+        
+        <!-- Resources -->
+        <div class="section">
+            <h2>📚 الموارد والمراجع</h2>
+            <ul>
+                <li><a href="README.md" style="color: #00FF4C; text-decoration: none;">README.md</a> - دليل شامل للمشروع</li>
+                <li><a href="PROJECT.md" style="color: #00FF4C; text-decoration: none;">PROJECT.md</a> - معلومات تفصيلية</li>
+                <li><a href="https://fonts.google.com" target="_blank" style="color: #00FF4C; text-decoration: none;">Google Fonts</a> - مصدر الخطوط</li>
+                <li><a href="https://unsplash.com" target="_blank" style="color: #00FF4C; text-decoration: none;">Unsplash</a> - مصدر الصور</li>
+            </ul>
+        </div>
+        
+        <!-- Getting Help -->
+        <div class="section">
+            <h2>❓ الدعم والمساعدة</h2>
+            <p>في حال واجهت أي مشاكل:</p>
+            <ol>
+                <li>تأكد من فتح الملف الصحيح (<code>index.html</code>)</li>
+                <li>تحقق من اتصالك بالإنترنت (للصور والخطوط)</li>
+                <li>جرب متصفح مختلف</li>
+                <li>امسح الـ Cache وأعد تحميل الصفحة (Ctrl+Shift+Delete)</li>
+                <li>افتح أدوات المطور (F12) وتحقق من الأخطاء</li>
+            </ol>
+        </div>
+        
+        <!-- Call to Action -->
+        <div class="success" style="text-align: center;">
+            <p><strong>🎉 كل شيء جاهز للبدء!</strong></p>
+            <p>انقر على الزر أدناه أو افتح <code>index.html</code> للبدء.</p>
+            <a href="index.html" class="button">🚀 ذهاب للمتجر</a>
+        </div>
+        
+        <div class="footer">
+            <p>تم إنشاء هذا المشروع بواسطة <strong>GitHub Copilot</strong></p>
+            <p>© 2025 Gaming Store. جميع الحقوق محفوظة.</p>
+        </div>
+    </div>
+</body>
+</html>
